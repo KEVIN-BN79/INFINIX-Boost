@@ -2,14 +2,16 @@
 <div dir="rtl" align="right" lang="fa">
 <h1><bdi dir="ltr">INFINIX Boost</bdi> برای ویندوز</h1>
 <p>قبل از بازی انتخاب کنید کدام برنامه‌ها باز بمانند، کدام‌یک به اینترنت دسترسی داشته باشند و از چه دی‌ان‌اسی استفاده کنید. برای شروع یا پایان حالت بازی روی نشان ∞ بزنید.</p>
-<p><strong><a href="https://github.com/KEVIN-BN79/INFINIX-Boost/releases/download/v1.2.0/INFINIX-Boost-Setup-1.2.0-x64.exe">دانلود نسخهٔ ۱٫۲٫۰ برای ویندوز ۶۴ بیتی</a></strong> · <a href="https://github.com/KEVIN-BN79/INFINIX-Boost/releases/tag/v1.2.0">یادداشت انتشار و هش فایل</a></p>
-<h2>تازه‌های نسخهٔ ۱٫۲٫۰</h2>
+<p><strong><a href="https://github.com/KEVIN-BN79/INFINIX-Boost/releases/download/v1.2.1/INFINIX-Boost-Setup-1.2.1-x64.exe">دانلود نسخهٔ ۱٫۲٫۱ برای ویندوز ۶۴ بیتی</a></strong> · <a href="https://github.com/KEVIN-BN79/INFINIX-Boost/releases/tag/v1.2.1">یادداشت انتشار و هش فایل</a></p>
+<h2>تازه‌های نسخهٔ ۱٫۲٫۱</h2>
+<p>با کوچک‌کردن پنجره در ویندوز یا فرستادن آن به کنار ساعت، حرکت لوگو و به‌روزرسانی فهرست برنامه‌ها متوقف می‌شوند. برنامه کش تصویری را آزاد می‌کند و حالت بازی همچنان فعال می‌ماند. با بازگشت به پنجره، حرکت‌ها متناسب با وضعیت فعلی از سر گرفته می‌شوند.</p>
+<p>آیکون‌های برنامه‌ها هنگام نمایش هر ردیف بارگذاری می‌شوند. در آزمون یک‌دقیقه‌ای روی یک رایانه، حافظهٔ خصوصی با پنجرهٔ باز از ۱۸۴٫۷ به ۹۲٫۶ مِبی‌بایت رسید. رندر نرم‌افزاری ممکن است هنگام نمایش انیمیشن پردازنده را بیشتر درگیر کند. جزئیات اندازه‌گیری در یادداشت انتشار آمده است.</p>
+<h2>امکانات و راهنمای DNS</h2>
 <ul>
 <li>رابط راست‌چین فارسی با فونت وزیرمتن ضخیم، منوهای کوچک‌تر، دو پوسته و نشان متحرک برای وضعیت‌های مختلف.</li>
 <li>برای افزودن گروهی، اتصال شبکه را انتخاب کنید و در هر خط یک پروفایل بنویسید. نام و آدرس دوم اختیاری‌اند. اگر خطی نامعتبر یا تکراری باشد، تا اصلاح آن هیچ خطی ذخیره نمی‌شود.</li>
 <li>کنار هر پروفایل دکمهٔ ویرایش و حذف قرار دارد. برای حذف پروفایل وابسته به یک قانون دامنه، ابتدا آن قانون را تغییر دهید.</li>
 <li>تست دستی به هر آدرس یکتا پنج درخواست برای <bdi dir="ltr">example.com</bdi> روی پورت ۵۳ با UDP می‌فرستد. اول تعداد پاسخ‌های معتبر و سپس میانهٔ زمان پاسخ ملاک است. این تست تنظیمات ویندوز را تغییر نمی‌دهد و پینگ بازی را اندازه نمی‌گیرد.</li>
-<li>هنگام مخفی شدن پنجره، پویانمایی و بررسی فهرست برنامه‌ها متوقف می‌شود. برای بازگشت، روی آیکون کنار ساعت کلیک کنید.</li>
 </ul>
 <p><img src="screenshots/fa-game-mode.png" width="216" alt="حالت بازی"> <img src="screenshots/fa-dns.png" width="216" alt="پروفایل‌های DNS"> <img src="screenshots/fa-bulk.png" width="216" alt="افزودن گروهی"> <img src="screenshots/fa-test.png" width="216" alt="تست DNS"></p>
 <p>تصاویر نمونه‌اند. نتیجهٔ تست به مسیر و وضعیت شبکهٔ شما بستگی دارد.</p>
@@ -20,9 +22,15 @@
 
 ## English
 
-**INFINIX Boost 1.2.0** lets you choose which apps stay open, manage their internet access, and switch DNS profiles during a game. Press ∞ to start or stop game mode.
+**INFINIX Boost 1.2.1** lets you choose which apps stay open, manage their internet access, and switch DNS profiles during a game. Press ∞ to start or stop game mode.
 
-[Download for Windows x64](https://github.com/KEVIN-BN79/INFINIX-Boost/releases/download/v1.2.0/INFINIX-Boost-Setup-1.2.0-x64.exe) · [Release notes and SHA-256](https://github.com/KEVIN-BN79/INFINIX-Boost/releases/tag/v1.2.0)
+[Download for Windows x64](https://github.com/KEVIN-BN79/INFINIX-Boost/releases/download/v1.2.1/INFINIX-Boost-Setup-1.2.1-x64.exe) · [Release notes and SHA-256](https://github.com/KEVIN-BN79/INFINIX-Boost/releases/tag/v1.2.1)
+
+### What's new in 1.2.1
+
+Minimize the window or send it to the tray to pause animations and list refreshes. Boost releases the visual caches and keeps game mode running. Restore the window to resume animation for the current state. App icons load as their rows come into view.
+
+In a one-minute test on one PC, private memory with the window open fell from 184.7 to 92.6 MiB. Software rendering can use more CPU during visible animation. See the release notes for working set measurements and test coverage.
 
 <p><img src="screenshots/en-game-mode.png" width="216" alt="Game mode"> <img src="screenshots/en-dns.png" width="216" alt="DNS profiles"> <img src="screenshots/en-bulk.png" width="216" alt="Bulk import"> <img src="screenshots/en-test.png" width="216" alt="DNS test"></p>
 
