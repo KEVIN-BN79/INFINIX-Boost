@@ -1,42 +1,47 @@
 <p dir="rtl" align="right" lang="fa"><strong>فارسی</strong> · <a href="#english">English</a></p>
-
 <div dir="rtl" align="right" lang="fa">
-<h1>🎮 <bdi dir="ltr">INFINIX Boost</bdi></h1>
-<p>ابزار حالت بازی برای ویندوز. پیش از شروع بازی می‌توانید برنامه‌های پس‌زمینه را مدیریت کنید، دسترسی اینترنت برنامه‌های انتخابی را محدود کنید و برای اتصال شبکهٔ خود یک پروفایل <bdi dir="ltr">DNS</bdi> انتخاب کنید.</p>
-<h2>✨ امکانات</h2>
-<p>🎛️ انتخاب برنامه‌هایی که باز می‌مانند و مدیریت دسترسی هر برنامه به اینترنت<br>
-🌐 پروفایل‌های <bdi dir="ltr">DNS</bdi> و قوانین دامنه در حالت بازی<br>
-⏸️ توقف موقت <bdi dir="ltr">Windows Update</bdi> در صورت امکان و توقف اختیاری <bdi dir="ltr">Windows Search</bdi><br>
-↩️ بازگردانی تنظیمات شبکه و سرویس‌ها پس از خاموش کردن حالت بازی<br>
-🌗 رابط فارسی و انگلیسی، پوسته‌های روشن و تیره و دسترسی از کنار ساعت ویندوز</p>
-<h2>⬇️ دانلود و نصب نسخهٔ ۱٫۱٫۳</h2>
-<p><strong><a href="https://github.com/KEVIN-BN79/INFINIX-Boost/releases/download/v1.1.3/INFINIX-Boost-Setup-1.1.3-x64.exe">دانلود نصاب ویندوز ۶۴ بیتی</a></strong> · <a href="https://github.com/KEVIN-BN79/INFINIX-Boost/releases/tag/v1.1.3">یادداشت انتشار و فایل بررسی هش</a></p>
-<p>به ویندوز ۶۴ بیتی و <bdi dir="ltr">.NET Framework 4.8</bdi> نیاز دارید. نصب و فعال‌سازی حالت بازی به تأیید مدیر نیاز دارند. پیش از فعال‌سازی، کارهای بازتان را ذخیره کنید و پس از بازی همان دکمهٔ ∞ را بزنید تا حالت بازی خاموش شود.</p>
-<p>نصاب بدون امضای دیجیتال ناشر منتشر شده است. می‌توانید هش <bdi dir="ltr">SHA-256</bdi> فایل دانلودشده را با فایل هش انتشار مقایسه کنید.</p>
-<h2>📸 تصاویر نسخهٔ فارسی</h2>
-<p><img src="screenshots/fa-game-mode.png" alt="حالت بازی با رابط فارسی" width="270"> <img src="screenshots/fa-dns.png" alt="تنظیم پروفایل DNS با رابط فارسی" width="270"></p>
+<h1><bdi dir="ltr">INFINIX Boost</bdi> برای ویندوز</h1>
+<p>قبل از بازی انتخاب کنید کدام برنامه‌ها باز بمانند، کدام‌یک به اینترنت دسترسی داشته باشند و از چه دی‌ان‌اسی استفاده کنید. برای شروع یا پایان حالت بازی روی نشان ∞ بزنید.</p>
+<p><strong><a href="https://github.com/KEVIN-BN79/INFINIX-Boost/releases/download/v1.2.0/INFINIX-Boost-Setup-1.2.0-x64.exe">دانلود نسخهٔ ۱٫۲٫۰ برای ویندوز ۶۴ بیتی</a></strong> · <a href="https://github.com/KEVIN-BN79/INFINIX-Boost/releases/tag/v1.2.0">یادداشت انتشار و هش فایل</a></p>
+<h2>تازه‌های نسخهٔ ۱٫۲٫۰</h2>
+<ul>
+<li>رابط راست‌چین فارسی با فونت وزیرمتن ضخیم، منوهای کوچک‌تر، دو پوسته و نشان متحرک برای وضعیت‌های مختلف.</li>
+<li>برای افزودن گروهی، اتصال شبکه را انتخاب کنید و در هر خط یک پروفایل بنویسید. نام و آدرس دوم اختیاری‌اند. اگر خطی نامعتبر یا تکراری باشد، تا اصلاح آن هیچ خطی ذخیره نمی‌شود.</li>
+<li>کنار هر پروفایل دکمهٔ ویرایش و حذف قرار دارد. برای حذف پروفایل وابسته به یک قانون دامنه، ابتدا آن قانون را تغییر دهید.</li>
+<li>تست دستی به هر آدرس یکتا پنج درخواست برای <bdi dir="ltr">example.com</bdi> روی پورت ۵۳ با UDP می‌فرستد. اول تعداد پاسخ‌های معتبر و سپس میانهٔ زمان پاسخ ملاک است. این تست تنظیمات ویندوز را تغییر نمی‌دهد و پینگ بازی را اندازه نمی‌گیرد.</li>
+<li>هنگام مخفی شدن پنجره، پویانمایی و بررسی فهرست برنامه‌ها متوقف می‌شود. برای بازگشت، روی آیکون کنار ساعت کلیک کنید.</li>
+</ul>
+<p><img src="screenshots/fa-game-mode.png" width="216" alt="حالت بازی"> <img src="screenshots/fa-dns.png" width="216" alt="پروفایل‌های DNS"> <img src="screenshots/fa-bulk.png" width="216" alt="افزودن گروهی"> <img src="screenshots/fa-test.png" width="216" alt="تست DNS"></p>
+<p>تصاویر نمونه‌اند. نتیجهٔ تست به مسیر و وضعیت شبکهٔ شما بستگی دارد.</p>
+<h2>پیش از شروع</h2>
+<p>ویندوز ۶۴ بیتی و ‎.NET Framework 4.8 لازم است. پیش از نصب، نسخهٔ قبلی را از کنار ساعت ببندید. نصاب امضای دیجیتال ندارد. هش فایل را با فایل انتشار مقایسه کنید. برنامه را عادی باز کنید. نصب و فعال‌سازی حالت بازی به تأیید مدیر نیاز دارند.</p>
+<p>کارهای باز را ذخیره کنید. حالت بازی در صورت امکان به‌روزرسانی ویندوز و در صورت انتخاب شما جست‌وجوی ویندوز را موقتاً متوقف می‌کند. مخفی کردن پنجره حالت بازی را پایان نمی‌دهد. هنگام خاموش کردن، برنامه برای بازگرداندن تنظیمات و بازکردن دوبارهٔ برنامه‌ها تلاش می‌کند. اگر هشدار بازیابی دیدید، تنظیمات شبکه و سرویس‌ها را بررسی کنید.</p>
 </div>
 
 ## English
 
-**INFINIX Boost** is a Windows game-mode utility. It lets you manage background apps, limit internet access for selected apps, and choose a DNS profile for your network connection before playing.
+**INFINIX Boost 1.2.0** lets you choose which apps stay open, manage their internet access, and switch DNS profiles during a game. Press ∞ to start or stop game mode.
 
-### ✨ Features
+[Download for Windows x64](https://github.com/KEVIN-BN79/INFINIX-Boost/releases/download/v1.2.0/INFINIX-Boost-Setup-1.2.0-x64.exe) · [Release notes and SHA-256](https://github.com/KEVIN-BN79/INFINIX-Boost/releases/tag/v1.2.0)
 
-- 🎛️ Choose which apps stay open and manage their internet access.
-- 🌐 Use DNS profiles and domain rules during game mode.
-- ⏸️ Temporarily pause Windows Update when possible and optionally pause Windows Search.
-- ↩️ Restore network and service settings when game mode ends.
-- 🌗 Switch between Persian and English, light and dark themes, and control game mode from the system tray.
+<p><img src="screenshots/en-game-mode.png" width="216" alt="Game mode"> <img src="screenshots/en-dns.png" width="216" alt="DNS profiles"> <img src="screenshots/en-bulk.png" width="216" alt="Bulk import"> <img src="screenshots/en-test.png" width="216" alt="DNS test"></p>
 
-### ⬇️ Download and install v1.1.3
+### DNS profiles and measurement
 
-**[Download the Windows x64 installer](https://github.com/KEVIN-BN79/INFINIX-Boost/releases/download/v1.1.3/INFINIX-Boost-Setup-1.1.3-x64.exe)** · [Release notes and checksum file](https://github.com/KEVIN-BN79/INFINIX-Boost/releases/tag/v1.1.3)
+Choose a network adapter and paste one profile per line. The name and secondary IPv4 address are optional. Duplicate or invalid rows prevent the whole import. Importing keeps your current selection. Edit or delete individual profiles from the list. Change any domain rules using a profile before deleting it.
 
-Requires 64-bit Windows and .NET Framework 4.8. Installation and game-mode activation require administrator approval. Save your open work before activating game mode, then press the ∞ button again when you finish playing.
+```text
+Cloudflare 1.1.1.1 1.0.0.1
+Google 8.8.8.8 8.8.4.4
+9.9.9.9
+```
 
-The installer is unsigned. You can compare the downloaded file’s SHA‑256 hash with the checksum attached to the release.
+**Test DNS** sends five A queries for `example.com` to each distinct address over UDP port 53 using the current route. It leaves Windows DNS unchanged. Results rank valid response count first, then lower median latency. These timings depend on your network and do not predict game ping. Screenshots use example profiles and an illustrative app list.
 
-### 📸 English screenshots
+### Using game mode
 
-<img src="screenshots/en-game-mode.png" alt="Game mode in English" width="270"> <img src="screenshots/en-dns.png" alt="DNS profile editor in English" width="270">
+- Requires x64 Windows and .NET Framework 4.8. Quit any previous version from the tray before upgrading. The installer is unsigned. Compare the file hash with the release checksum.
+- Launch as a standard user. Installation and game-mode activation require administrator approval. Save your work before activating.
+- Windows Update can pause when available. Pausing Windows Search is optional. Domain rules apply to matching domains on the system.
+- The animated control shows the current state. Hiding the window stops list refresh and animation while game mode continues. Use the tray to reopen or stop.
+- On stop, Boost attempts to restore settings and reopen closed apps. Check network and service settings if a recovery warning appears.
